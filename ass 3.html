@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartShop - Online Store</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      background: #2874f0;
+      padding: 15px 0;
+      color: white;
+    }
+
+    .navbar {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+
+    .menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .menu li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    .menu li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    /* Product Cards */
+    .product-list {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      width: 220px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card button {
+      background: #2874f0;
+      color: white;
+      border: none;
+      padding: 8px;
+      width: 100%;
+      border-radius: 5px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background: #1f5fce;
+    }
+
+    /* Forms */
+    .form-container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    form {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #2874f0;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1f5fce;
+    }
+
+    /* Lists */
+    ul {
+      list-style: none;
+      text-align: left;
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 1.1em;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #2874f0;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    img.icon {
+      margin-top: 10px;
+      width: 120px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">SmartShop</h1>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#user">Login / Register</a></li>
+        <li><a href="#extras">More</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section">
+    <h2>Welcome to SmartShop</h2>
+    <p>Shop your favorite products with the best deals and fast delivery.</p>
+    <img class="icon" src="https://cdn-icons-png.flaticon.com/512/869/869636.png" alt="Shopping">
+  </section>
+
+  <!-- Product Section -->
+  <section id="products" class="section">
+    <h2>Popular Products</h2>
+    <div class="product-list">
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71k3gOik46L._SX679_.jpg" alt="Phone">
+        <h3>Smartphone</h3>
+        <p>₹25,999</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61CnyJ-IbML._SX679_.jpg" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>₹1,499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61-r9zOKBCL.SX679.jpg" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>₹55,999</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- User Section -->
+  <section id="user" class="section">
+    <h2>User Registration & Login</h2>
+
+    <div class="form-container">
+      <!-- Registration Form -->
+      <form id="registerForm">
+        <h3>Register</h3>
+        <input type="text" id="regName" placeholder="Full Name" required>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="password" id="regPassword" placeholder="Password (min 6 chars)" minlength="6" required>
+        <button type="submit">Register</button>
+      </form>
+
+      <!-- Login Form -->
+      <form id="loginForm">
+        <h3>Login</h3>
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPassword" placeholder="Password" minlength="6" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- More Options -->
+  <section id="extras" class="section">
+    <h2>More Options</h2>
+    <ul>
+      <li>🛒 Orders List</li>
+      <li>❤ Wishlist</li>
+      <li>💬 Comments & Reviews</li>
+      <li>📞 Customer Care</li>
+      <li>📊 Reporting</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: support@smartshop.com | Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>SmartShop is a modern e-commerce platform offering quality products with fast delivery and secure payments.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 SmartShop. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript Validation -->
+  <script>
+    // Registration Validation
+    document.getElementById("registerForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("regName").value.trim();
+      const email = document.getElementById("regEmail").value.trim();
+      const password = document.getElementById("regPassword").value.trim();
+
+      if (name === "" || email === "" || password === "") {
+        alert("⚠ Please fill all fields!");
+      } else if (password.length < 6) {
+        alert("⚠ Password must be at least 6 characters!");
+      } else {
+        alert("✅ Registration Successful!");
+        this.reset();
+      }
+    });
+
+    // Login Validation
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const email = document.getElementById("loginEmail").value.trim();
+      const password = document.getElementById("loginPassword").value.trim();
+
+      if (email === "" || password === "") {
+        alert("⚠ Please enter both email and password!");
+      } else if (password.length < 6) {
+        alert("⚠ Password too short!");
+      } else {
+        alert("✅ Login Successful!");
+        this.reset();
+      }
+    });
+  </script>
+</body>
+</html>
